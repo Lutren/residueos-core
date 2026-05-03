@@ -10,7 +10,7 @@ ActionGate primitives for approve/review/block decisions, residue ledgers and au
 |---|---|
 | repo | `residueos-core` |
 | status | `STAGED_LOCAL_ONLY` |
-| license | MIT candidate; thresholds remain DEMO_ONLY until calibrated. |
+| license | MIT License for this sanitized public skeleton; thresholds remain DEMO_ONLY until calibrated. |
 | fixtures | synthetic only |
 | private boundary | see `PRIVATE_EXCLUSIONS.md` |
 
